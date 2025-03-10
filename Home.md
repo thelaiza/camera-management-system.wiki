@@ -1,1 +1,3 @@
-Welcome to the camera-management-system wiki!
+# Sistema de Monitoramento de Câmeras
+## Proposta de Escopo
+Este projeto tem como objetivo o desenvolvimento de um Sistema de Monitoramento de Câmeras que permitirá aos usuários gerenciar suas câmeras de segurança através de funcionalidades de cadastro, remoção e visualização de logs de transações. O sistema registrará as ações realizadas, como a adição e remoção de câmeras, e permitirá que cada usuário visualize as câmeras associadas ao seu login.
