@@ -12,7 +12,6 @@ Este projeto tem como objetivo criar um **Sistema de Monitoramento de Câmeras**
 | Definição da arquitetura        | Laíza          | 10/03/2025     |
 | Protótipo (Figma)               | Laíza          | 31/03/2025     |
 | Criação dos endpoints REST      | Laíza          | 15/04/2025     |
-| Implementação de autenticação   | Laíza          | 20/04/2025     |
 | Registro e monitoramento de logs| Laíza          | 25/04/2025     |
 | Ajustes finais do backend       | Laíza          | 30/04/2025     |
 | Estrutura inicial do frontend   | Laíza          | 05/05/2025     |
