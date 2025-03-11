@@ -1,14 +1,15 @@
-## Tecnologias a serem utilizadas
+# Visão Tecnológica
 
-- **Frontend**: React
-- **Backend**: Python com Django
-- **Banco de Dados**: MySQL (usando MySQL Workbench para gerenciamento)
-- **Autenticação**: JWT (JSON Web Tokens) para controle de sessão e autenticação de usuários
-- **Outros**: Git, GitHub, Insomnia e Django REST Framework (extensão do Django para a criação de APIs RESTful) para comunicação entre frontend e backend
+## Tecnologias utilizadas
+- **Frontend:** React (para interface SPA)
+- **Backend:** Python com Django 
+- **Banco de Dados:** MySQL (Django ORM)
+- **Autenticação:** JWT (JSON Web Tokens)  
+- **Ferramentas adicionais:** Git, GitHub, Insomnia, Django REST Framework  
 
-
-**O projeto segue uma arquitetura monolítica, onde o back-end e o front-end se comunicam diretamente, sem a necessidade de serviços independentes.**
-- Simplicidade na implementação: Não exige a complexidade de microserviços
-- Facilidade de manutenção: Todo o código está concentrado em um único repositório, tornando a depuração e a atualização mais simples
-- Menor sobrecarga: Como o sistema não precisa escalar para múltiplos servidores ou serviços independentes, um monólito é mais eficiente nesse projeto
-- Tempo de desenvolvimento reduzido: Como o foco é apresentar um sistema funcional, essa abordagem permite um desenvolvimento mais rápido
+## Arquitetura
+O projeto adota uma **arquitetura monolítica**, onde frontend e backend se comunicam diretamente sem a necessidade de microserviços.
+✔ **Simplicidade na implementação**: Reduz a complexidade e facilita o desenvolvimento.  
+✔ **Facilidade de manutenção**: Código concentrado em um único repositório.  
+✔ **Menor sobrecarga**: Não há necessidade de escalar múltiplos serviços.  
+✔ **Tempo de desenvolvimento reduzido**: Permite entregar um sistema funcional rapidamente.  
