@@ -19,7 +19,7 @@
 - **RF7**: O sistema deve listar todos os usuários cadastrados.  
 - **RF8**: O sistema deve permitir a edição das informações dos usuários.  
 - **RF9**: O sistema deve permitir a exclusão de usuários.  
-- **RF10**: O sistema deve registrar logs de eventos e ações realizadas.  
+- **RF10**: O sistema deve registrar logs de ações realizadas.  
 - **RF11**: O sistema deve permitir a visualização do histórico de alterações.  
 
 ### **Requisitos não funcionais**
