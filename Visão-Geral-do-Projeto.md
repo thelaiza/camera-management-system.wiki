@@ -26,5 +26,4 @@
 - **RNF1**: O sistema deve permitir múltiplos usuários simultâneos sem perda de desempenho.  
 - **RNF2**: O sistema deve armazenar logs de atividades para auditoria.  
 - **RNF3**: O sistema deve permitir a recuperação de dados em caso de falhas.  
-- **RNF4**: O sistema deve suportar autenticação e controle de permissões.  
-- **RNF5**: O sistema deve oferecer uma interface responsiva para diferentes telas.  
+- **RNF4**: O sistema deve oferecer uma interface responsiva para diferentes telas.  
