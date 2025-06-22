@@ -3,7 +3,7 @@
 ## Tecnologias utilizadas
 - **Frontend:** React (para interface SPA)
 - **Backend:** Python com Django 
-- **Banco de Dados:** MySQL (Django ORM)
+- **Banco de Dados:** PostgreSQL
 - **Autenticação:** JWT (JSON Web Tokens)  
 - **Ferramentas adicionais:** Git, GitHub, Insomnia, Django REST Framework  
 
